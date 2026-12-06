@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/rendoarsandi/tiny-checkers-4k/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/rendoarsandi/tiny-checkers-4k/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A deterministic 4 KB pure-Python checkers engine combining a Gen-9 3-phase quantized bilinear 8-unit SWAR PairNet evaluator, an exact unified 3-piece all-pieces (men+kings) and 4-king DTC-40 retrograde endgame tablebase generated at startup, and PVS search with aspiration windows, depth-preferred TT, exact Log-LMR, RFP, razoring, futility, LMP, killers, history aging/malus, level-aware draw contempt, stability early-exit, and deterministic node budgeting.
+A deterministic 4 KB pure-Python checkers engine combining a Gen-13 3-phase quantized bilinear 8-unit SWAR PairNet evaluator (3-table symmetric LUT), an exact full 2pc + 3pc + 4pc (`2v2` all-pieces, men and kings) DTC-40 retrograde endgame tablebase built at startup, and Turbo PVS search with aspiration windows, depth-preferred TT, exact Log-LMR, RFP, razoring, futility, LMP, killers, history aging/malus, level-calibrated draw contempt, instability time extension, and deterministic level-weighted node budgeting.
 
 ## Run it
 
